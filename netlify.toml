@@ -1,0 +1,9 @@
+[build]
+command = "npm run build:client"
+publish = "dist/static"
+
+# SPA fallback for React Router on Netlify
+[[redirects]]
+from = "/*"
+to = "/index.html"
+status = 200
